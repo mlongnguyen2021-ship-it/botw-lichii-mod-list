@@ -1,6 +1,6 @@
 # Breath of the Wild mods for Lichii
 
-Download links for the installed Switch 1.9.0 setup. The local ports and custom builds listed below are stored in the Lichii profile on the PC.
+Download links for the Switch 1.9.0 setup. [Build the custom mods](CUSTOM-MODS.md) for 4× weapon durability, quarter-cost movement stamina, True Wild Set, and the optional HD texture port.
 
 ## Graphics and performance
 
